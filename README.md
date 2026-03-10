@@ -1,8 +1,8 @@
 # Mi Primer Repositorio
 
 Este repositorio fue creado como practica academica .
-Autor : Nombre del estudiante
-Programa : I n g e n i e r a de Sistemas
+Autor : Wilber Wesley Galvan Blanco
+Programa : Ingeniera de Sistemas
 descripsion : soy un joven curioso con mucos talentos. me gusta la musica y el futbol.
 
 
